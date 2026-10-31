@@ -1,0 +1,4 @@
+## Wat vond je van de feedback van je mentor, welke feedback ga je verwerken voor de sprint review
+Het was niet echt concrete feedback die ik heb ontvangen maar wel super veel tips. Hoe je alvast van te voren moet gaan voorbereiden voor een sprint review, wat voor soort vragen je kan gaan stellen en ook hoe je op basis van je vragen meer vragen kunt stellen. Ook hoe je het beste kunt herhalen wat je opdrachtgever zegt zodat je laat zien dat je luistert en het begrijpt.
+## Wat is jouw belangrijkste vraag voor de opdrachtgever die je wil stellen tijdens de sprint review
+Onze huidige sprint ging voornamelijk over toegankelijkheid, daar hebben we ook een aantal testen gedaan op onze client website. Aangezien mijn kleurencontrast zich niet voldoet aan de huidige huisstijl van de podcast pagina wil ik dus vragen of deze aangepast kan worden en het beste ook voorbeelden geven zodat hij gelijk al een beeld heeft van hoe het eruit komt te zien.
