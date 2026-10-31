@@ -7,3 +7,8 @@ Het zijn 10~12 woorden per regel en het is lekker leesbaar dus ja Josef Müller 
 ## Welke stappen neem je om mobile first te werken?
 1. We gebruiken het Mobile First principe, te zien aan de min-width media query.
 1. We gebruiken CSS Nesting voor media queries
+## Op welke manier kan je visuele hierarchie aanbrengen in je ontwerp?
+* Door grootte
+* Animatie
+* Kleur/Contrast
+* Witruimte / Positie
