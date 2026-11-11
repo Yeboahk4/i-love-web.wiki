@@ -1,3 +1,18 @@
+# Samenvatting van Workshop Stylesheet for styleguide
+
+In deze workshop hebben wij geleerd hoe verschillende websites hun classes en custom properties noemen. Deze test heb ik samen met mijn klasgenoot gedaan op 3 verschillende websites om te kijken wat zij overeen hebben betreft class namen voor buttons of h1.
+
+(Zie voorbeeld)
+
+<img width="380" height="263" alt="image" src="https://github.com/user-attachments/assets/3f3eec43-28a6-49f0-83c9-8ab466267a55" />
+
+Ik heb ook in mijn learning journal geexperimenteerd met custom properties die een **HSL*** gebruiken voor kleur. **HSL*** is een schaal van 0 - 360 waarin je kunt bepalen welke kleur je precies wilt hebben. Met deze schaal kun je ook de "lightness" en de "saturation" bepalen.
+
+_*HSL staat voor **Hue** (tint), **Saturation** (verzadiging) en **Lightness** (lichtsterkte)._
+
+<img width="216" height="211" alt="image" src="https://github.com/user-attachments/assets/205ab38d-5eae-424a-9172-7c0efec89e7e" />
+
+
 # Checkout
 
 ## Schrijf drie dingen op die je vandaag hebt geleerd over CSS
