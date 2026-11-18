@@ -15,9 +15,9 @@ In Sprint 2 heb je de basisregels voor goede leesbare teksten op het web geleerd
 
 ## Font-Family Serif, sans-serif, monospace..
 
-Lettertype Serif houdt in dat het van die schreeftekens heeft aan het einde van elke letter.
+Lettertype Serif houdt in dat het van die schreefletters heeft aan het einde van elke letter.
 
-Sans-serif, is dus dat er GEEN schreeftekens aan het einde van elke letter is.
+Sans-serif, is dus dat er GEEN schreefletters aan het einde van elke letter is.
 
 Monospace: Houdt in dat elke letter begint op dezelfde lijn, handig voor getallen.
 
