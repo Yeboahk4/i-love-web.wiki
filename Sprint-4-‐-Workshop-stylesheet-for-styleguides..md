@@ -36,4 +36,5 @@ Custom property is een variabel die je een bepaalde waarde kunt geven. Voorbeeld
 
 ## Schrijf op in welke nieuwe CSS feature jij je wilt verdiepen.
 
-Het is geen nieuwe feature, maar waar ik me meer in moet gaan verdiepen is voornamelijk is de media quirry zodat ik meer DRY werk.
+Ik wil meer mobile first gaan werken, zodat ik in de toekomst de @media query beter begrijp. Mijn opdrachtgever wilt namelijk een website hebben die gebruikersvriendelijk is voor mobiel, dus om dan mobile first te werken zou hier handig voor zijn.
+
