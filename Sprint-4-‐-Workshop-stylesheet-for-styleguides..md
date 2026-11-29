@@ -38,3 +38,4 @@ Custom property is een variabel die je een bepaalde waarde kunt geven. Voorbeeld
 
 Ik wil meer mobile first gaan werken, zodat ik in de toekomst de @media query beter begrijp. Mijn opdrachtgever wilt namelijk een website hebben die gebruikersvriendelijk is voor mobiel, dus om dan mobile first te werken zou hier handig voor zijn.
 
+Ook hoe ik te werk moet gaan met Light en Dark mode, ik heb nog niet onderzocht hoe ik dit makkelijk in code moet brengen. Als ik er nu een idee voor moet hebben; denk ik dat je twee van dezelfde files moet hebben en zodra je op een "dark" of "light" mode drukt dan verander je van file?
