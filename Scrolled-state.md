@@ -6,7 +6,14 @@ De **.scrolled class** wordt gebruikt om de styling van een element dynamisch aa
 
 ## Voorbeeld
 
+CSS
+
 <img width="652" height="200" alt="image" src="https://github.com/user-attachments/assets/03b95302-1804-444a-9375-7dfac89848a5" />
+
+JavaScript
+
+<img width="616" height="161" alt="image" src="https://github.com/user-attachments/assets/dbbcf257-9567-4cc2-936f-86b60776574a" />
+
 
 ## Werking
 
